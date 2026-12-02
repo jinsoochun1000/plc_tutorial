@@ -1,0 +1,48 @@
+## [빌드 산출물]
+[Bb]in/
+[Oo]bj/
+[Ll]og/
+[Ll]ogs/
+
+## [Visual Studio 임시 및 설정 파일]
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+*.userprefs
+
+## [JetBrains Rider]
+.idea/
+*.sln.iml
+
+## [Visual Studio Code]
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+*.code-workspace
+
+## [NuGet 및 종속성 패키지]
+*.nuget.props
+*.nuget.targets
+packages/
+*.nupkg
+
+## [테스트 및 코드 분석 산출물]
+TestResults/
+[Tt]est[Rr]esult*/
+[Bb]uild[Ll]og.*
+*.visualstate
+
+## [게시(Publish) 산출물]
+publish/
+*.azurePubxml
+*.pubxml
+
+## [기타 OS/툴 임시 파일]
+Thumbs.db
+.DS_Store
+*.swp
+*~
