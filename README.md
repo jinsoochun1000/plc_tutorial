@@ -1,5 +1,7 @@
 # PLC Monitoring Tutorial — 개발자 가이드
 
+![PLC Monitoring Tutorial 메인 화면 (Virtual Simulator 연결 상태)](v1/screenshot/스크린샷%202026-12-02%20225341.png)
+
 PC(MES/HMI)와 미쓰비시 MELSEC PLC 사이의 **실시간 모니터링(M 비트 / D 워드)** 과 **작업지시 핸드셰이크**를 학습하기 위한 .NET 8 WPF 튜토리얼 프로젝트입니다.
 실제 PLC가 없어도 **가상 시뮬레이터 드라이버**로 바로 실행할 수 있고, 같은 UI에서 **MC Protocol 3E Frame (Binary) TCP 드라이버**로 바꿔 실제 장비에 연결할 수도 있습니다.
 
